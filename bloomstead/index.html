@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Bloomstead - coming soon | Northshore Press</title>
+  <meta name="description" content="Bloomstead is a cosy multiplayer gardening card game. Coming soon to Android, Windows, macOS and the web." />
+  <link rel="canonical" href="https://bloomstead.northshorepress.co/" />
+
+  <!-- Social previews. No screenshots of unreleased content: the key art only. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Northshore Press" />
+  <meta property="og:title" content="Bloomstead - coming soon" />
+  <meta property="og:description" content="A cosy multiplayer gardening card game. Coming soon." />
+  <meta property="og:image" content="https://bloomstead.northshorepress.co/cover.png" />
+  <meta property="og:url" content="https://bloomstead.northshorepress.co/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" href="icon-512.png" />
+  <link rel="apple-touch-icon" href="icon-512.png" />
+
+  <!-- Fredoka: the same family the game uses for its titles (OFL), so the wordmark matches. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Palette lifted from the game (scripts/client/ui/ac_theme.gd) so the page and the game agree. */
+    :root {
+      --cream:        #fff8e6;
+      --cream-dark:   #f1e3c0;
+      --brown:        #6b5640;
+      --brown-soft:   #9a8363;
+      --green:        #6fc27a;
+      --green-dark:   #459a58;
+      --coral:        #ff8f87;
+      --sun:          #ffd35c;
+      --sun-dark:     #d9a62b;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'Fredoka', 'Segoe UI', Tahoma, Verdana, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+    /* ---------- hero ---------- */
+    header.hero {
+      padding: 56px 0 0;
+      text-align: center;
+    }
+
+    .hero img.keyart {
+      display: block;
+      width: 100%;
+      max-width: 630px;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 22px;
+      box-shadow: 0 14px 34px rgba(107, 86, 64, 0.22);
+    }
+
+    /* The key art already carries the wordmark, so the page must not repeat it: an <h1> is kept for
+       screen readers and search engines, but visually hidden. */
+    h1.wordmark {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .tagline {
+      font-size: clamp(1.05rem, 2.6vw, 1.3rem);
+      color: var(--brown-soft);
+      margin: 26px auto 22px;
+      max-width: 44ch;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--sun);
+      color: #6b4f10;
+      border: 3px solid var(--sun-dark);
+      border-radius: 999px;
+      padding: 8px 22px;
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* ---------- sections ---------- */
+    section { padding: 44px 0 0; }
+
+    section h2 {
+      font-size: 1.6rem;
+      margin: 0 0 14px;
+      color: var(--green-dark);
+    }
+
+    .lead { font-size: 1.12rem; margin: 0 0 18px; }
+
+    /* Teaser facts: small, warm, no mechanics revealed. */
+    ul.facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+
+    ul.facts li {
+      background: #fff;
+      border: 2px solid var(--cream-dark);
+      border-radius: 16px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    ul.facts .dot {
+      flex: 0 0 auto;
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      background: var(--green);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+    }
+
+    /* The single, deliberately quiet screenshot. */
+    figure.teaser { margin: 0; }
+    figure.teaser img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 18px;
+      border: 3px solid var(--cream-dark);
+      box-shadow: 0 10px 26px rgba(107, 86, 64, 0.16);
+    }
+    figure.teaser figcaption {
+      font-size: 0.92rem;
+      color: var(--brown-soft);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .platforms {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      padding: 0;
+      list-style: none;
+      margin: 0;
+    }
+    .platforms li {
+      background: #fff;
+      border: 2px solid var(--cream-dark);
+      border-radius: 999px;
+      padding: 7px 18px;
+      font-size: 0.98rem;
+      color: var(--brown);
+    }
+
+    /* ---------- footer ---------- */
+    footer {
+      margin-top: 56px;
+      padding: 26px 0 34px;
+      background: var(--cream-dark);
+      border-top: 3px solid #e4d2a8;
+      text-align: center;
+      font-size: 0.94rem;
+      color: var(--brown-soft);
+    }
+    footer a { color: var(--green-dark); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    footer .legal { margin-top: 8px; }
+    footer .legal a { margin: 0 8px; }
+
+    a { color: var(--green-dark); }
+  </style>
+</head>
+
+<body>
+
+<header class="hero wrap">
+  <img class="keyart" src="cover.png" alt="Bloomstead: a small garden with a windmill, painted in soft pastel colours." width="630" height="500" />
+  <h1 class="wordmark">Bloomstead</h1>
+  <p class="tagline">A cosy multiplayer gardening game about planting a small garden with other people.</p>
+  <span class="badge">Coming soon</span>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>What it is</h2>
+    <p class="lead">
+      Bloomstead is a shared garden. Everyone tends the same little plot, and every plant, rock and lantern
+      has opinions about its neighbours. Where you put something matters more than what you put there.
+    </p>
+    <p>
+      It is meant to be unhurried: short rounds, gentle music, and gardens that look like a painted toy set.
+      You can play on your own or with friends, and you can always just look at what everyone else made.
+    </p>
+  </section>
+
+  <section>
+    <h2>A few things to know</h2>
+    <ul class="facts">
+      <li><span class="dot">1</span><span>Play together - share one garden with up to four gardeners</span></li>
+      <li><span class="dot">2</span><span>Short rounds, so a garden never takes over an evening</span></li>
+      <li><span class="dot">3</span><span>Cosy, hand-painted look - no timers shouting at you</span></li>
+      <li><span class="dot">4</span><span>Cross-platform: Android, Windows, macOS and the web</span></li>
+    </ul>
+    <p style="margin-top:18px;color:var(--brown-soft)">
+      We are keeping the details under a leaf for now - maps, plants and scoring will be revealed closer to release.
+    </p>
+  </section>
+
+  <section>
+    <h2>A first look</h2>
+    <figure class="teaser">
+      <img src="first-look.png" alt="A small Bloomstead garden: a windmill, a flowering tree, a birdbath and rows of tulips on a hillside." width="1024" height="500" loading="lazy" />
+      <figcaption>Early in development - still growing.</figcaption>
+    </figure>
+    <p style="text-align:center;color:var(--brown-soft);margin-top:16px">
+      We would rather show you one honest glimpse of the garden than a gallery of screens. There will be more to see at release.
+    </p>
+  </section>
+
+  <section>
+    <h2>Where it will be</h2>
+    <ul class="platforms">
+      <li>Android</li>
+      <li>Windows</li>
+      <li>macOS</li>
+      <li>Browser</li>
+    </ul>
+    <p style="text-align:center;margin-top:18px;color:var(--brown-soft)">
+      No release date yet. Follow Northshore Press to hear when the gate opens.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 Northshore Press LLC &middot; Bellingham, WA</div>
+    <div class="legal">
+      <a href="terms/">Terms of Service</a>
+      <a href="refund/">Refund Policy</a>
+      <a href="privacy/">Privacy Policy</a>
+      <a href="https://northshorepress.co/delete-account-bloomstead/">Delete your account</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

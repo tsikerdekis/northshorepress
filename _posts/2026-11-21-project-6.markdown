@@ -1,0 +1,12 @@
+---
+layout: default
+modal-id: 6
+date: 2026-11-21
+img: bloomstead.png
+alt: Bloomstead game icon: a small garden with a windmill
+title: Bloomstead
+project-date: Coming soon
+category: Gardening Game
+description: A cosy multiplayer gardening game. Share one small garden with other gardeners, plant what suits its neighbours, and enjoy short, unhurried rounds. Coming soon to Android, Windows, macOS and the web.
+external_url: https://bloomstead.northshorepress.co/
+---
