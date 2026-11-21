@@ -3,7 +3,7 @@ layout: default
 modal-id: 6
 date: 2026-11-21
 img: bloomstead.png
-alt: "Bloomstead game icon - a small garden with a windmill"
+alt: "Bloomstead cover - a cosy low-poly garden with a pond, cherry blossoms, a fountain and friendly little gardeners"
 title: Bloomstead
 project-date: Coming soon
 category: Gardening Game
