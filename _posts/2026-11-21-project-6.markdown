@@ -3,7 +3,7 @@ layout: default
 modal-id: 6
 date: 2026-11-21
 img: bloomstead.png
-alt: Bloomstead game icon: a small garden with a windmill
+alt: "Bloomstead game icon - a small garden with a windmill"
 title: Bloomstead
 project-date: Coming soon
 category: Gardening Game
