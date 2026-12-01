@@ -18,7 +18,7 @@ We collect certain information automatically when you use the Game. This include
 
 - **Device Information:** Model, operating system, language, device ID, and similar technical data.
 - **Usage Data:** Gameplay behavior, session duration, crash reports, and in-game interactions.
-- **Advertising Data:** Ad impressions, clicks, and interactions (collected via Unity Ads).
+- **Advertising Data:** Ad impressions, clicks, and interactions (collected via Google AdMob, and via Unity Ads in earlier versions of the Game).
 
 We do **not** collect personally identifiable information such as your name, email address, or phone number.
 
@@ -31,7 +31,7 @@ The data we collect is used to:
 - Monitor game performance and fix bugs
 - Improve user experience and gameplay
 - Analyze aggregate user behavior (via Unity Analytics)
-- Serve relevant ads (via Unity Ads)
+- Serve relevant ads (via Google AdMob, and Unity Ads in earlier versions)
 
 ---
 
@@ -43,9 +43,13 @@ We use the following third-party services:
 
 Unity Analytics collects anonymous usage data to help us understand how users interact with the Game. For more info, see the [Unity Privacy Policy](https://unity.com/legal/privacy-policy).
 
+### Google AdMob
+
+The current version of the Game displays ads using Google AdMob. Google may collect your device’s advertising ID, IP address, and ad interaction data to deliver, limit, and measure ads, and may use them to personalize ads where you have not opted out. For users under 13, we disable personalized ad tracking and request only non-personalized ads, to comply with COPPA. For more info, see the [Google Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
+
 ### Unity Ads
 
-The Game displays ads using Unity Ads. These ads may use device identifiers and behavioral data to serve more relevant content. For more info, see the [Unity Ads Privacy Policy](https://unity.com/legal/privacy-policy).
+Earlier versions of the Game display ads using Unity Ads (through ironSource LevelPlay). These ads may use device identifiers and behavioral data to serve more relevant content. For more info, see the [Unity Ads Privacy Policy](https://unity.com/legal/privacy-policy).
 
 ---
 
@@ -89,4 +93,4 @@ Email: [support@northshorepress.co](mailto:support@northshorepress.co)
 
 ---
 
-_Last updated: June 17, 2025_
+_Last updated: December 1, 2026_
