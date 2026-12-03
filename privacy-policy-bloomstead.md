@@ -6,7 +6,7 @@ permalink: /privacy-policy-bloomstead/
 
 # Privacy Policy
 
-**Effective Date:** November 21, 2026
+**Effective Date:** December 2, 2026
 
 Northshore Press LLC ("we", "our", or "us") respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you play our game **"Bloomstead"** (the "Game") on Android, the web, or desktop.
 
@@ -28,10 +28,11 @@ Bloomstead is a multiplayer gardening card game. To play with other people you c
 - **Friend list:** the players you have added as friends, and any pending friend requests. Both sides of a friendship are stored.
 - **Platform:** whether the account was created on Android, the web or desktop. A name only has to be unique on the platform it was chosen on, so this is needed to tell two players with the same name apart.
 - **Account timestamps:** when the account was created and when it was last used.
+- **Play days and session length:** which days (UTC) your account played, how long each login lasted and how many rounds it included. We do not record your taps, your device, your address or your email for this.
 
 ### Information collected by advertising and billing partners
 
-- **Advertising data (via Google AdMob):** the advertising identifier (Advertising ID) of your device, IP address, approximate (coarse) location derived from it, device and app information, and ad interactions such as impressions and clicks.
+- **Advertising data (via Google AdMob):** the advertising identifier (Advertising ID) of your device, IP address, approximate (coarse) location derived from it, device and app information, and ad interactions such as impressions and clicks. Google's advertising software also collects app interactions (such as app launches and taps) and diagnostic information (such as crash logs and performance data).
 - **Purchase information:** the product you bought and an identifier plus status for the transaction. On Android this comes from **Google Play Billing**; on Windows, macOS and the web it comes from **Paddle**, our merchant of record. **We never see or store your card number or billing address** - payment is handled entirely by Google Play or Paddle, and Paddle also handles sales tax and invoices.
 
 ### Information we process but do not store
@@ -60,6 +61,7 @@ We use the information above only to:
 - Prevent cheating, abuse and brute-force password guessing
 - **Show advertising**, and measure whether it was seen (see section 5)
 - **Process in-app purchases** and deliver what you bought (see section 5)
+- Understand how often players come back and how long they play, so we can improve the Game
 - Operate, maintain and debug the service
 
 We do **not** sell your personal information, and we do not use your account data (username, password, stars, friends) for advertising or profiling.
@@ -112,7 +114,8 @@ Account and star data are stored on servers we operate, located in the **United 
 
 - **Account data** (username, password hash, stars, friends, timestamps) is kept until you delete your account.
 - **Login tokens** expire automatically within 30 days.
-- **Gameplay data** is not retained at all.
+- **Gardens and round scores** are not retained after the round.
+- **Session records** (length and rounds) are deleted after 400 days. **Play days** are kept until you delete your account. Both are deleted with the account.
 - **Purchase records** are kept as long as needed to honour your purchase, to restore it if you reinstall, and to meet tax and accounting obligations.
 - **Advertising data** is retained by Google according to its own policies; we do not store it ourselves.
 
@@ -120,7 +123,7 @@ Account and star data are stored on servers we operate, located in the **United 
 
 You can delete your account from inside the Game at any time: open the account menu and choose **"Delete my account"**. You will be asked to confirm with your password.
 
-Deleting your account **permanently and immediately** removes your account, your stars, your leaderboard entry, and your friendships. This cannot be undone. Note that a deleted account cannot be restored, so any stars you earned are lost.
+Deleting your account **permanently and immediately** removes your account, your stars, your leaderboard entry, your friendships, and your play-day and session records. This cannot be undone. Note that a deleted account cannot be restored, so any stars you earned are lost.
 
 Deleting your account does **not** cancel or refund in-app purchases. On Android those are handled by Google Play - see [Google Play refunds](https://support.google.com/googleplay/answer/2479637). On Windows, macOS and the web they are handled by Paddle, our merchant of record - see our [Refund Policy](https://bloomstead.northshorepress.co/refund/). To control personalised advertising, use the consent prompt in the Game or your device's advertising settings.
 
@@ -159,4 +162,4 @@ Bellingham, WA 98226, USA
 
 ---
 
-_Last updated: November 21, 2026_
+_Last updated: December 2, 2026_
