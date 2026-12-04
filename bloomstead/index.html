@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>Bloomstead - coming December 18 | Northshore Press</title>
-  <meta name="description" content="Bloomstead is a cosy multiplayer gardening card game. Coming December 18, 2026 to Android, Windows, macOS and the web." />
+  <meta name="description" content="Bloomstead is a cosy multiplayer gardening card game. Coming December 18, 2026 to Android, Windows, Linux, macOS and the web. Pre-register now on Google Play." />
   <link rel="canonical" href="https://bloomstead.northshorepress.co/" />
 
   <!-- Social previews. No screenshots of unreleased content: the key art only. -->
@@ -172,6 +172,69 @@
       color: var(--brown);
     }
 
+    /* ---------- store buttons ---------- */
+    .stores {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 14px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+    @media (max-width: 640px) {
+      .stores { grid-template-columns: 1fr; }
+    }
+    .stores li { display: flex; }
+    .store {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      background: #fff;
+      border: 2px solid var(--cream-dark);
+      border-radius: 16px;
+      padding: 14px 18px;
+      text-decoration: none;
+      color: var(--brown);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .store:hover {
+      border-color: var(--green);
+      box-shadow: 0 8px 20px rgba(107, 86, 64, 0.14);
+      transform: translateY(-2px);
+    }
+    .store .ico {
+      flex: 0 0 auto;
+      width: 38px; height: 38px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 1.05rem;
+      background: var(--green);
+      color: #fff;
+    }
+    .store .lbl { display: flex; flex-direction: column; line-height: 1.25; }
+    .store .lbl strong { font-size: 1.02rem; }
+    .store .lbl span { font-size: 0.84rem; color: var(--brown-soft); }
+
+    /* Not available yet: still visible, clearly muted, not a dead link. */
+    .store.soon { cursor: default; opacity: 0.72; }
+    .store.soon:hover { transform: none; box-shadow: none; border-color: var(--cream-dark); }
+    .store.soon .ico { background: var(--brown-soft); }
+    .store .pill {
+      margin-left: auto;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--brown-soft);
+      background: var(--cream-dark);
+      border-radius: 999px;
+      padding: 3px 9px;
+      white-space: nowrap;
+    }
+
     /* ---------- footer ---------- */
     footer {
       margin-top: 56px;
@@ -198,6 +261,10 @@
   <h1 class="wordmark">Bloomstead</h1>
   <p class="tagline">A cosy multiplayer gardening game about planting a small garden with other people.</p>
   <span class="badge">Coming December 18</span>
+  <p style="margin:18px auto 0;max-width:44ch;color:var(--brown-soft)">
+    <a href="https://play.google.com/store/apps/details?id=com.northshorepress.bloomstead" rel="noopener">Pre-register on Google Play</a>
+    and we will tell you the moment the gate opens.
+  </p>
 </header>
 
 <main class="wrap">
@@ -220,10 +287,55 @@
       <li><span class="dot">1</span><span>Play together - share one garden with up to four gardeners</span></li>
       <li><span class="dot">2</span><span>Short rounds, so a garden never takes over an evening</span></li>
       <li><span class="dot">3</span><span>Cosy, hand-painted look - no timers shouting at you</span></li>
-      <li><span class="dot">4</span><span>Cross-platform: Android, Windows, macOS and the web</span></li>
+      <li><span class="dot">4</span><span>Cross-platform: Android, Windows, Linux, macOS and your browser</span></li>
     </ul>
     <p style="margin-top:18px;color:var(--brown-soft)">
       We are keeping the details under a leaf for now - maps, plants and scoring will be revealed closer to release.
+    </p>
+  </section>
+
+  <section>
+    <h2>Where to get it</h2>
+    <ul class="stores">
+
+      <!-- Android: pre-registration is live now. Swap the label to "Google Play" on 18 Dec. -->
+      <li>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.northshorepress.bloomstead" rel="noopener">
+          <span class="ico" aria-hidden="true">&#9654;</span>
+          <span class="lbl"><strong>Google Play</strong><span>Android &middot; pre-register now</span></span>
+        </a>
+      </li>
+
+      <!-- Windows: the Store submission publishes 18 Dec 17:00 UTC; the product page 404s until then. -->
+      <li>
+        <span class="store soon" aria-disabled="true">
+          <span class="ico" aria-hidden="true">&#9633;</span>
+          <span class="lbl"><strong>Microsoft Store</strong><span>Windows 10/11 &middot; at launch</span></span>
+          <span class="pill">Soon</span>
+        </span>
+      </li>
+
+      <!-- itch.io: the page exists but is currently RESTRICTED (not public). Remove .soon when it goes live. -->
+      <li>
+        <span class="store soon" aria-disabled="true">
+          <span class="ico" aria-hidden="true">&#9671;</span>
+          <span class="lbl"><strong>itch.io</strong><span>Windows, Linux, macOS, browser</span></span>
+          <span class="pill">Soon</span>
+        </span>
+      </li>
+
+      <!-- CrazyGames: only a QA preview exists; there is no public game slug yet. -->
+      <li>
+        <span class="store soon" aria-disabled="true">
+          <span class="ico" aria-hidden="true">&#9733;</span>
+          <span class="lbl"><strong>CrazyGames</strong><span>Play in your browser</span></span>
+          <span class="pill">Soon</span>
+        </span>
+      </li>
+
+    </ul>
+    <p style="text-align:center;margin-top:18px;color:var(--brown-soft)">
+      Every version plays together, so a phone gardener can share a garden with someone on a laptop.
     </p>
   </section>
 
@@ -243,6 +355,7 @@
     <ul class="platforms">
       <li>Android</li>
       <li>Windows</li>
+      <li>Linux</li>
       <li>macOS</li>
       <li>Browser</li>
     </ul>
